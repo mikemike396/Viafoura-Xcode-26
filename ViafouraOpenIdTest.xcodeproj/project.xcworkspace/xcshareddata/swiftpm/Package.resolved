@@ -1,0 +1,15 @@
+{
+  "originHash" : "5780ca08e229bbccb3af666fab38005ee455c8465ff56763d71863be7b4506db",
+  "pins" : [
+    {
+      "identity" : "sdk-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/viafoura/sdk-ios.git",
+      "state" : {
+        "revision" : "efb1773fe18b5f39bb877003351204b297cd8031",
+        "version" : "1.2.35"
+      }
+    }
+  ],
+  "version" : 3
+}
